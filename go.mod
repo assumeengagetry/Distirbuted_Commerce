@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	aidanwoods.dev/go-paseto v1.6.0
-	github.com/alicebob/miniredis/v2 v2.39.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/exaring/otelpgx v0.13.0
 	github.com/getkin/kin-openapi v0.153.0
 	github.com/gin-gonic/gin v1.12.0
