@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project documentation
+    url: https://github.com/assumeengagetry/Distirbuted_Commerce/tree/main/docs
+    about: Read architecture, operations, security, release, and recovery documentation.
+  - name: Contributor guide
+    url: https://github.com/assumeengagetry/Distirbuted_Commerce/blob/main/CONTRIBUTING.md
+    about: Review local setup, verification commands, and pull request expectations.
