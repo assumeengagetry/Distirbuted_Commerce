@@ -157,18 +157,18 @@ Gin and gRPC remain transport adapters around typed boundaries. The three API pr
 | --- | --- |
 | Language | Go 1.26.12 |
 | HTTP | Gin 1.12 |
-| RPC | gRPC-Go 1.83 |
+| RPC | gRPC-Go 1.85 |
 | Contracts | Protocol Buffers 3, Buf 1.72 |
 | Access tokens | PASETO v4.local |
 | Password hashing | Argon2id |
 | Database | PostgreSQL 17 |
 | Driver and pool | pgx/v5 |
 | SQL generation | sqlc 1.31 |
-| Migration | golang-migrate 4.18 |
+| Migration | golang-migrate 4.19 (CLI 4.18) |
 | Local containers | Rootless Podman Quadlet |
-| Cache and queue | Redis 7.4, go-redis 9.22, Asynq 0.26 |
+| Cache and queue | Redis 7.4, go-redis 9.24, Asynq 0.26 |
 | Logging | Standard library `log/slog` |
-| Metrics and traces | Prometheus client 1.24, OpenTelemetry 1.45/contrib 0.70, OTLP/gRPC |
+| Metrics and traces | Prometheus client 1.25, OpenTelemetry 1.48/contrib 0.73, OTLP/gRPC 1.48 |
 | Supply chain | Syft 1.51, Trivy 0.74, Cosign 3.1, GitHub attestations, Kyverno policy |
 | Service manager | systemd user services |
 
