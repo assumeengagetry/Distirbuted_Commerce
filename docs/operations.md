@@ -4,7 +4,8 @@ This runbook covers local development and the Phase 9 production deployment
 contract. Read [architecture.md](architecture.md) for dependency and consistency
 boundaries, [security.md](security.md) before changing trust, secrets, or network
 policy, [release.md](release.md) for trusted publication and promotion, and
-[backup-restore.md](backup-restore.md) for recovery and credential rotation.
+[backup-restore.md](backup-restore.md) for recovery and credential rotation,
+and [troubleshooting.md](troubleshooting.md) for common local startup failures.
 
 The Kubernetes manifests deploy only user-service, order-service,
 payment-service, job-worker, and the migrator Job. They do not deploy
