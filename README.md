@@ -303,7 +303,7 @@ make benchmark BENCHTIME=1s COUNT=5
 make release-check
 ```
 
-`make benchmark` records parsing, validation, hashing, and cache-decoding costs only. Shared CI runner results are informational and are not service capacity claims. Read [docs/architecture.md](docs/architecture.md), [docs/operations.md](docs/operations.md), and [docs/security.md](docs/security.md) before production deployment.
+`make benchmark` records parsing, validation, hashing, and cache-decoding costs only. Shared CI runner results are informational and are not service capacity claims. Read [docs/architecture.md](docs/architecture.md), [docs/operations.md](docs/operations.md), and [docs/security.md](docs/security.md) before production deployment. For common local startup failures, see [docs/troubleshooting.md](docs/troubleshooting.md).
 
 Phase 9 release controls are documented in [docs/release.md](docs/release.md) and [docs/backup-restore.md](docs/backup-restore.md). `make release-manifest-check FILE=<rendered.yaml>` is the promotion gate for a fully substituted overlay; the checked-in production overlay deliberately remains a non-deployable placeholder until a trusted release supplies real digests.
 
