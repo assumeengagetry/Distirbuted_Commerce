@@ -86,8 +86,13 @@ help:
 		'check             Run static checks, tests, race tests, and build' \
 		'release-check     Add integration, vulnerability, module, and generation gates' \
 		'sqlc              Generate typed database code' \
+		'sqlc-vet          Vet sqlc queries' \
 		'proto-generate     Generate Go protobuf and gRPC code' \
+		'proto-format       Format protobuf contracts with pinned Buf' \
 		'proto-lint         Lint protobuf contracts with pinned Buf' \
+		'mod-check         Fail when go.mod/go.sum are not tidy' \
+		'vulncheck         Scan reachable Go vulnerabilities' \
+		'quadlet-check     Validate rootless Quadlet unit files' \
 		'migrate-install   Build the pinned golang-migrate CLI' \
 		'infra-up          Recreate and start rootless Podman Quadlets' \
 		'infra-down        Stop development infrastructure' \
@@ -95,6 +100,7 @@ help:
 		'infra-logs        Follow PostgreSQL and Redis journal logs' \
 		'migrate-up        Apply all database migrations' \
 		'migrate-down      Revert one database migration' \
+		'migrate-version   Show the applied migration version' \
 		'migrate-create    Create a migration; pass NAME=<name>'
 
 init:
