@@ -22,6 +22,10 @@ func Serve(
 	if ctx == nil || logger == nil || handler == nil {
 		return fmt.Errorf("HTTP server context, logger, and handler are required")
 	}
+	if cfg.Address == "" || cfg.ReadHeaderTimeout <= 0 || cfg.ReadTimeout <= 0 ||
+		cfg.WriteTimeout <= 0 || cfg.IdleTimeout <= 0 || cfg.ShutdownTimeout <= 0 {
+		return fmt.Errorf("HTTP server address and positive read-header, read, write, idle, and shutdown timeouts are required")
+	}
 	tlsConfig := &tls.Config{MinVersion: tls.VersionTLS13}
 	if cfg.TLSCertFile != "" {
 		certificate, err := tls.LoadX509KeyPair(cfg.TLSCertFile, cfg.TLSKeyFile)
